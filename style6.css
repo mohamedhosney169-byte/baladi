@@ -1,0 +1,6 @@
+/* ---------- real map (OpenStreetMap) ---------- */
+.map-box{height:280px;width:100%;border-radius:16px;overflow:hidden;border:1px solid #dbe7e3;background:#eef4f2;position:relative;z-index:0}
+.map-box .leaflet-container{border-radius:16px;font-family:Cairo,sans-serif}
+.map-pin span{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;color:#fff;font-size:16px;box-shadow:0 3px 8px rgba(0,0,0,.25);border:2px solid #fff}
+.map-off{display:flex;align-items:center;justify-content:center;height:100%;color:#7d8f8b;font-size:14px}
+.leaflet-container .leaflet-control-attribution{font-size:9px}
